@@ -1,0 +1,94 @@
+.header {
+  text-align: center;
+  padding: 60px 20px 40px;
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.sub {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 0 80px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.item {
+  border-radius: 18px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.info {
+  background: white;
+  padding: 14px 16px;
+  position: relative;
+}
+
+.serviceTag {
+  position: absolute;
+  top: -16px;
+  right: 16px;
+  font-size: 0.72rem;
+  padding: 4px 10px;
+  background: var(--cream);
+  border-radius: 50px;
+  color: var(--muted);
+}
+
+.dogName {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.breed {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.loadMore {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.cta {
+  margin: 0 80px 80px;
+  background: var(--coral);
+  border-radius: 20px;
+  padding: 50px;
+  text-align: center;
+  color: white;
+}
+
+.ctaTitle {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.ctaSub {
+  opacity: 0.85;
+  margin-bottom: 24px;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,12 @@
+.stars {
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+}
+
+.filled {
+  color: #f0a030;
+}
+
+.empty {
+  color: #ddd;
+}

@@ -1,0 +1,375 @@
+.header {
+  text-align: center;
+  padding: 60px 20px 40px;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+.title em {
+  font-style: italic;
+  color: var(--coral);
+}
+
+.sub {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  margin: 28px auto 40px;
+  max-width: 480px;
+}
+
+.stepGroup {
+  display: flex;
+  align-items: center;
+}
+
+.stepItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+}
+
+.stepNum {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: var(--sand);
+  color: var(--muted);
+}
+
+.stepActive .stepNum {
+  background: var(--coral);
+  color: white;
+}
+
+.stepActive .stepLabel {
+  font-weight: 600;
+}
+
+.stepLine {
+  width: 50px;
+  height: 1px;
+  background: var(--border);
+  margin: 0 8px;
+}
+
+/* ── Layout ── */
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 24px;
+  padding: 0 80px 80px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.07);
+  align-self: start;
+}
+
+/* ── Service tabs ── */
+
+.tabLabel {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: 7px 16px;
+  border-radius: 50px;
+  border: 1.5px solid var(--border);
+  font-size: 0.82rem;
+  cursor: pointer;
+  background: transparent;
+  color: var(--dark);
+  transition: all 0.2s;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.tab:hover {
+  border-color: var(--coral);
+  color: var(--coral);
+}
+
+.tabActive {
+  background: var(--coral);
+  color: white;
+  border-color: var(--coral);
+}
+
+/* ── Calendar ── */
+
+.calHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.calMonth {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.calNavGroup {
+  display: flex;
+  gap: 8px;
+}
+
+.calNav {
+  background: none;
+  border: 1.5px solid var(--border);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  margin-bottom: 24px;
+}
+
+.calDayName {
+  text-align: center;
+  font-size: 0.7rem;
+  color: var(--muted);
+  padding: 6px 0;
+  font-weight: 500;
+}
+
+.calDay {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: all 0.15s;
+  border: 1.5px solid transparent;
+  background: transparent;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.calDay:hover:not(:disabled):not(.calSelected) {
+  border-color: var(--coral);
+  color: var(--coral);
+}
+
+.calInactive {
+  color: var(--border);
+  cursor: default;
+}
+
+.calSelected {
+  background: var(--coral);
+  color: white;
+}
+
+/* ── Time slots ── */
+
+.timeLabel {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+  margin-top: 16px;
+}
+
+.timeSlots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.timeSlot {
+  padding: 7px 14px;
+  border-radius: 50px;
+  border: 1.5px solid var(--border);
+  font-size: 0.82rem;
+  cursor: pointer;
+  background: transparent;
+  color: var(--dark);
+  transition: all 0.15s;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.timeSlot:hover:not(:disabled) {
+  border-color: var(--coral);
+  color: var(--coral);
+}
+
+.slotTaken {
+  opacity: 0.3;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+
+.slotSelected {
+  background: var(--dark);
+  color: white;
+  border-color: var(--dark);
+}
+
+/* ── Summary ── */
+
+.summaryTitle {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.summaryRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.summaryIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.iconRed {
+  background: rgba(212, 97, 74, 0.15);
+  color: var(--coral);
+}
+
+.iconBlue {
+  background: rgba(100, 120, 200, 0.1);
+  color: #4060c0;
+}
+
+.summaryInfoLabel {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.summaryInfoVal {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.summaryInfoSub {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 20px 0;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.totalLabel {
+  font-size: 0.85rem;
+}
+
+.totalPrice {
+  color: var(--coral);
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.continueBtn {
+  width: 100%;
+  background: var(--coral);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  margin-bottom: 8px;
+  transition: background 0.2s;
+}
+
+.continueBtn:hover {
+  background: var(--coral-light);
+}
+
+.summaryNote {
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.firstTime {
+  margin-top: 16px;
+  background: var(--cream);
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}

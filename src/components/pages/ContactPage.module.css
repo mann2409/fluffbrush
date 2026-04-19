@@ -1,0 +1,183 @@
+.header {
+  text-align: center;
+  padding: 60px 20px 40px;
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.phone {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: var(--coral);
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.note {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+/* ── Info cards ── */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding: 40px 80px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px 22px;
+}
+
+.cardIcon {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: var(--coral);
+}
+
+.cardTitle {
+  font-weight: 700;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+.cardBody {
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+/* ── Map ── */
+
+.map {
+  margin: 0 80px 40px;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 260px;
+  background: linear-gradient(135deg, #c8d8c0 0%, #b0c8b8 50%, #a8c0b0 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.mapPin {
+  width: 44px;
+  height: 44px;
+  background: var(--coral);
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  box-shadow: 0 4px 16px rgba(212, 97, 74, 0.4);
+  position: relative;
+}
+
+.mapPin::after {
+  content: '🐾';
+  transform: rotate(45deg);
+  font-size: 1.1rem;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.mapPopup {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.mapOpen {
+  color: #4a9a4a;
+  font-size: 0.78rem;
+}
+
+.mapDirections {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  background: white;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 0.78rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ── CTA card ── */
+
+.ctaCard {
+  margin: 0 80px 80px;
+  background: var(--dark);
+  border-radius: 20px;
+  padding: 40px 50px;
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 30px;
+  align-items: center;
+  color: white;
+}
+
+.ctaSub {
+  font-size: 0.8rem;
+  opacity: 0.6;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.ctaTitle {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.ctaDesc {
+  font-size: 0.85rem;
+  opacity: 0.7;
+  line-height: 1.6;
+}
+
+.ctaImg {
+  border-radius: 14px;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #d4a090, #b07060);
+}

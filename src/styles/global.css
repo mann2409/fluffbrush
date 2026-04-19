@@ -1,0 +1,128 @@
+:root {
+  --cream: #f5f0e8;
+  --dark: #1e2235;
+  --coral: #d4614a;
+  --coral-light: #e07a65;
+  --sand: #e8dcc8;
+  --white: #ffffff;
+  --muted: #8a8070;
+  --border: rgba(0, 0, 0, 0.08);
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+}
+
+/* ─── Shared button variants ─────────────────────────────────────────────── */
+
+.btn-primary {
+  background: var(--coral);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 22px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background 0.2s, transform 0.1s;
+}
+.btn-primary:hover {
+  background: var(--coral-light);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--dark);
+  border: 1.5px solid rgba(0, 0, 0, 0.2);
+  border-radius: 50px;
+  padding: 10px 22px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: border-color 0.2s;
+}
+.btn-outline:hover {
+  border-color: var(--dark);
+}
+
+.btn-ghost {
+  border: 1.5px solid rgba(0, 0, 0, 0.2);
+  border-radius: 50px;
+  padding: 10px 20px;
+  background: transparent;
+  color: var(--dark);
+  font-size: 0.85rem;
+  white-space: nowrap;
+  transition: border-color 0.2s;
+}
+.btn-ghost:hover {
+  border-color: var(--dark);
+}
+
+.btn-dark {
+  background: var(--dark);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 24px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.btn-glass {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 24px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* ─── Service card colour swatches ──────────────────────────────────────── */
+
+.service-color-1 { background: linear-gradient(135deg, #d4a090 0%, #b87060 60%, #c89080 100%); }
+.service-color-2 { background: linear-gradient(135deg, #90b8a8 0%, #709880 60%, #80a898 100%); }
+.service-color-3 { background: linear-gradient(135deg, #c8b870 0%, #a89850 60%, #b8a860 100%); }
+.service-color-4 { background: linear-gradient(135deg, #d4b090 0%, #b49070 50%, #c4a888 100%); }
+.service-color-5 { background: linear-gradient(135deg, #c09898 0%, #a07878 60%, #b08888 100%); }
+.service-color-6 { background: linear-gradient(135deg, #90b0b8 0%, #7090a0 60%, #80a0a8 100%); }
+
+/* ─── Team photo colour swatches ─────────────────────────────────────────── */
+
+.team-color-1 { background: linear-gradient(135deg, #d4a090, #b07060); }
+.team-color-2 { background: linear-gradient(135deg, #90b8a8, #608090); }
+.team-color-3 { background: linear-gradient(135deg, #c8b870, #a09050); }
+.team-color-4 { background: linear-gradient(135deg, #c0a8d8, #9080b8); }
+
+/* ─── About image colour swatches ────────────────────────────────────────── */
+
+.about-img-color-1 { background: linear-gradient(135deg, #d4a090 0%, #b07060 100%); }
+.about-img-color-2 { background: linear-gradient(135deg, #90b8a8 0%, #608090 100%); }
+.about-img-color-3 { background: linear-gradient(135deg, #c8b870 0%, #a09050 100%); }
+
+/* ─── Scrollbar ──────────────────────────────────────────────────────────── */
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--sand); border-radius: 3px; }
